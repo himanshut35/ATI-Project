@@ -1,0 +1,373 @@
+2026-04-06 14:11:50 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 14:11:50 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 14:12:07 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 14:12:07 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 18:41:16 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 18:41:16 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 18:41:31 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 18:41:31 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 18:44:57 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 18:44:57 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 18:45:07 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 18:45:07 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 22:23:41 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 22:23:41 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 22:24:24 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 22:24:24 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 22:38:11 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 22:38:11 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 22:38:24 [main] ERROR BaseClass - This is a Error Message
+2026-04-06 22:38:24 [main] FATAL BaseClass - This is a fatal message
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - unable to enter textjava.util.concurrent.TimeoutException
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c93fca67e8592725ca20ce0b4778e059, findElement {using=name, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - Element is not visibleSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=css selector, value=input[name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - unable to enter textSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=css selector, value=input[name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - unable to describe the elementSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//button[text()=' Login ']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to enter textjava.util.concurrent.TimeoutException
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c93fca67e8592725ca20ce0b4778e059, clearElement {id=f.7D7EEFB4F1491359911014F8D4A9E282.d.AA313FF4A4802D74CD24ED73A33DB7D7.e.12}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c93fca67e8592725ca20ce0b4778e059)] -> name: username]
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - Element is not visibleSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=css selector, value=input[name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - element is not clickableSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//button[text()=' Login ']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to enter textSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=css selector, value=input[name='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - unable to click element
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to describe the elementSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//button[text()=' Login ']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - Element is not visibleSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//p[text()='Invalid credentials']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - element is not clickableSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//button[text()=' Login ']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to click element
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - Unable to compare text Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//p[text()='Invalid credentials']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - Element is not visibleSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//div[@class='oxd-brand-banner']//img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to describe the elementSession ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//div[@class='oxd-brand-banner']//img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - Element is not displayed Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, findElement {using=xpath, value=//div[@class='oxd-brand-banner']//img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] ERROR BaseClass - This is a Error Message
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] FATAL BaseClass - This is a fatal message
+2026-04-06 23:54:47 [TestNG-test=OrangeHRMTest-2] ERROR ActionDriver - Element is not visibleExpected condition failed: waiting for visibility of element located by By.xpath: //p[text()='Invalid credentials'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62907}, goog:processID: 11428, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62907/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 90afd2bc3ff346c8985fb150b2b6390f
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] ERROR BaseClass - This is a Error Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] FATAL BaseClass - This is a fatal message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] ERROR BaseClass - This is a Error Message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] FATAL BaseClass - This is a fatal message
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:14 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to describe the elementno such element: Unable to locate element: {"method":"xpath","selector":"//button[text()=' Login ']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d79f049e117bf1fb916b9e0976b88e7c, findElement {value=//button[text()=' Login '], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51681}, goog:processID: 7404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51681/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d79f049e117bf1fb916b9e0976b88e7c
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:30:46 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - element is not clickableExpected condition failed: waiting for element to be clickable: By.xpath: //button[text()=' Login '] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51681}, goog:processID: 7404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51681/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d79f049e117bf1fb916b9e0976b88e7c
+2026-04-07 15:30:56 [TestNG-test=OrangeHRMTest-1] ERROR ActionDriver - unable to click element
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-07 22:34:50 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] ERROR BaseClass - This is a Error Message
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] FATAL BaseClass - This is a fatal message
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] ERROR BaseClass - This is a Error Message
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] FATAL BaseClass - This is a fatal message
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] ERROR BaseClass - This is a Error Message
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] FATAL BaseClass - This is a fatal message
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] FATAL BaseClass - This is a fatal message
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] ERROR BaseClass - This is a Error Message
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] FATAL BaseClass - This is a fatal message

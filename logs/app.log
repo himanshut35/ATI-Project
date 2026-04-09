@@ -1,0 +1,1842 @@
+2026-04-06 14:11:33 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 14:11:35 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 14:11:50 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 14:11:50 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 14:11:50 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 14:11:50 [main] WARN  BaseClass - This is a warn message
+2026-04-06 14:11:50 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 14:11:50 [main] INFO  ActionDriver - entered text :abc
+2026-04-06 14:11:50 [main] INFO  ActionDriver - entered text :admin
+2026-04-06 14:11:52 [main] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 14:11:53 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 14:12:07 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 14:12:07 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 14:12:07 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 14:12:07 [main] WARN  BaseClass - This is a warn message
+2026-04-06 14:12:07 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 14:12:08 [main] INFO  ActionDriver - entered text :admin
+2026-04-06 14:12:08 [main] INFO  ActionDriver - entered text :admin123
+2026-04-06 18:40:56 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 18:40:59 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 18:41:16 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 18:41:16 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 18:41:16 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 18:41:16 [main] WARN  BaseClass - This is a warn message
+2026-04-06 18:41:16 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 18:41:16 [main] INFO  ActionDriver - entered text on:Element with text: abc
+2026-04-06 18:41:17 [main] INFO  ActionDriver - entered text on:Element with text: admin
+2026-04-06 18:41:17 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:41:18 [main] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 18:41:19 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 18:41:31 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 18:41:31 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 18:41:31 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 18:41:31 [main] WARN  BaseClass - This is a warn message
+2026-04-06 18:41:31 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 18:41:32 [main] INFO  ActionDriver - entered text on:Element with text: admin
+2026-04-06 18:41:32 [main] INFO  ActionDriver - entered text on:Element with text: admin123
+2026-04-06 18:41:32 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:41:35 [main] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 18:41:36 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:41:37 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:44:42 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 18:44:43 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 18:44:57 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 18:44:57 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 18:44:57 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 18:44:57 [main] WARN  BaseClass - This is a warn message
+2026-04-06 18:44:57 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 18:44:57 [main] INFO  ActionDriver - entered text on:Element with text: -->abc
+2026-04-06 18:44:58 [main] INFO  ActionDriver - entered text on:Element with text: -->admin
+2026-04-06 18:44:58 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:44:59 [main] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 18:45:01 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 18:45:07 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 18:45:07 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 18:45:07 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 18:45:07 [main] WARN  BaseClass - This is a warn message
+2026-04-06 18:45:07 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 18:45:07 [main] INFO  ActionDriver - entered text on:Element with text: -->admin
+2026-04-06 18:45:08 [main] INFO  ActionDriver - entered text on:Element with text: -->admin123
+2026-04-06 18:45:08 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:45:10 [main] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 18:45:10 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 18:45:12 [main] INFO  ActionDriver - clicked an element --> unable to describe the element
+2026-04-06 22:23:33 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 22:23:36 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:23:41 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:23:41 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:23:41 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 22:23:41 [main] WARN  BaseClass - This is a warn message
+2026-04-06 22:23:41 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 22:23:53 [main] INFO  ActionDriver - entered text on:Element with id: -->abc
+2026-04-06 22:23:53 [main] INFO  ActionDriver - entered text on:Element with id: -->admin
+2026-04-06 22:23:54 [main] INFO  ActionDriver - clicked an element --> Element with name: 
+2026-04-06 22:24:00 [main] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 22:24:01 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:24:24 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:24:24 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:24:24 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 22:24:24 [main] WARN  BaseClass - This is a warn message
+2026-04-06 22:24:24 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 22:24:26 [main] INFO  ActionDriver - entered text on:Element with id: -->admin
+2026-04-06 22:24:26 [main] INFO  ActionDriver - entered text on:Element with id: -->admin123
+2026-04-06 22:24:26 [main] INFO  ActionDriver - clicked an element --> Element with name: 
+2026-04-06 22:24:41 [main] INFO  ActionDriver - Displayed element isElement with id: 
+2026-04-06 22:24:41 [main] INFO  ActionDriver - clicked an element --> Element with id: 
+2026-04-06 22:24:45 [main] INFO  ActionDriver - clicked an element --> Element with name: 
+2026-04-06 22:37:55 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 22:37:56 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:38:11 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:38:11 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:38:11 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 22:38:11 [main] WARN  BaseClass - This is a warn message
+2026-04-06 22:38:11 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 22:38:11 [main] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-06 22:38:12 [main] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-06 22:38:12 [main] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 22:38:13 [main] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 22:38:14 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:38:24 [main] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:38:24 [main] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:38:24 [main] DEBUG BaseClass - This is a debug message
+2026-04-06 22:38:24 [main] WARN  BaseClass - This is a warn message
+2026-04-06 22:38:24 [main] INFO  BaseClass - ActionDriver instance is created
+2026-04-06 22:38:24 [main] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 22:38:25 [main] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 22:38:25 [main] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 22:38:27 [main] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 22:38:27 [main] INFO  ActionDriver - clicked an element --> Element with text: Jane user
+2026-04-06 22:38:28 [main] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 22:58:44 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 22:58:47 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:58:47 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:58:47 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:58:47 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-06 22:58:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ActionDriver instance is created: 21
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 22:58:57 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-06 22:58:58 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-06 22:58:59 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - unable to quit the driver:Timed out waiting for driver server to stop.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c93fca67e8592725ca20ce0b4778e059, quit {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58646}, goog:processID: 12236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58646/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-04-06 23:01:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 23:02:00 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:02:17 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ActionDriver instance is created: 22
+2026-04-06 23:02:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:02:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:02:33 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:02:36 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 23:02:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Jane user
+2026-04-06 23:02:58 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 23:36:11 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 23:36:15 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:36:16 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:36:16 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:36:17 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-06 23:36:27 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-06 23:36:31 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 21
+2026-04-06 23:36:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:36:33 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-06 23:36:34 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:36:35 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 23:36:35 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 23:36:36 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-06 23:36:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:36:53 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:36:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:36:55 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 23:36:55 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-06 23:36:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 23:54:00 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 23:54:02 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:54:02 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:54:02 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:54:02 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-06 23:54:05 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-06 23:54:06 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-06 23:54:12 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-06 23:54:13 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:54:13 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:54:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-06 23:54:15 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:54:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-06 23:54:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:54:20 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:54:21 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:54:21 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-06 23:54:22 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 28
+2026-04-06 23:54:23 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 23:54:25 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] DEBUG BaseClass - This is a debug message
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] WARN  BaseClass - This is a warn message
+2026-04-06 23:54:26 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - actiondriver initialised for thread: 29
+2026-04-06 23:54:37 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 23:56:40 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 23:56:42 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:56:42 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:56:42 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:56:42 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] DEBUG BaseClass - This is a debug message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] WARN  BaseClass - This is a warn message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-06 23:56:50 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:56:51 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:56:51 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:56:51 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:56:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:56:52 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:56:52 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:56:53 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 23:56:53 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 23:56:53 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-06 23:56:55 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:56:56 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-06 23:56:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-06 23:56:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-06 23:56:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:56:58 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-06 23:58:53 [main] INFO  BaseClass - config.properties file loaded
+2026-04-06 23:58:55 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:58:55 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:58:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:58:55 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-06 23:59:02 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-06 23:59:05 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-06 23:59:06 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:59:06 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:59:06 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-06 23:59:06 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:59:10 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-06 23:59:10 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 21
+2026-04-06 23:59:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-06 23:59:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-06 23:59:13 [TestNG-test=OrangeHRMTest-3] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] TRACE BaseClass - This is a Trace Message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] DEBUG BaseClass - This is a debug message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] WARN  BaseClass - This is a warn message
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-5] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-06 23:59:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-06 23:59:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-06 23:59:15 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-06 23:59:17 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 14:56:28 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 14:56:34 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:56:34 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:56:34 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:56:34 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 14:56:47 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 14:56:48 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 14:56:49 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 14:56:50 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 14:56:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 14:56:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 14:56:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 14:56:57 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 14:57:01 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 14:57:02 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 14:57:03 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 14:57:19 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 14:57:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 14:57:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 14:57:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 14:57:32 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 14:57:33 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Danny Ocean
+2026-04-07 14:57:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-07 14:59:19 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 14:59:22 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:59:22 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:59:22 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:59:22 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 14:59:32 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 14:59:33 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 14:59:34 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 14:59:35 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 14:59:35 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 14:59:35 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 14:59:36 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 14:59:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 14:59:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 14:59:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 14:59:49 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 14:59:50 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 14:59:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:00:11 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:00:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:00:30 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:00:30 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Danny Ocean
+2026-04-07 15:00:43 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:13:56 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:13:59 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:13:59 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:13:59 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:13:59 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:14:10 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:14:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:14:11 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:14:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 15:14:14 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:14:15 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 28
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:14:20 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:14:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:14:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:14:22 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:14:23 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 15:14:26 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:14:43 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:14:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:14:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:14:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:14:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:14:47 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: aditya sins
+2026-04-07 15:14:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-07 15:18:35 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:18:38 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:18:38 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:18:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:18:38 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:18:45 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 28
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:18:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:18:47 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:18:48 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:18:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:18:48 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 15:18:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 15:18:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:18:52 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:19:07 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:19:08 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:19:08 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:19:08 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:19:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:19:16 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: aditya joshi
+2026-04-07 15:19:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:20:46 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:20:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:20:49 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:20:49 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:20:49 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:20:58 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-07 15:21:03 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:21:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:21:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:21:07 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:21:10 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:21:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 15:21:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:21:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:21:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:21:17 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text Matched Invalid credentials equalsInvalid credentials
+2026-04-07 15:21:18 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:21:34 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:21:35 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:21:45 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:21:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: aditya joshi
+2026-04-07 15:21:50 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:29:56 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:29:58 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:29:58 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:29:58 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:29:58 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:30:04 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:30:05 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:30:09 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:30:10 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:30:10 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:30:10 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:30:11 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 15:30:13 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:30:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:30:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:30:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-07 15:30:22 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:31:38 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:31:40 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:31:40 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:31:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:31:40 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:31:46 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:31:47 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:31:47 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:31:47 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:31:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 15:31:48 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:31:49 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:31:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:31:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:31:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: ajit kokare
+2026-04-07 15:31:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:36:03 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:36:06 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:36:06 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:36:06 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:36:06 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:36:11 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:36:12 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:36:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:36:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 15:36:15 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:36:16 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:36:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:36:22 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:36:23 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:36:24 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Testing kokare
+2026-04-07 15:36:25 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 15:37:43 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 15:37:45 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:37:45 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:37:45 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:37:45 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 15:37:51 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 15:37:52 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 15:37:53 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:37:53 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:37:53 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 15:37:54 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 15:37:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:37:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 15:37:59 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 15:38:00 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 15:38:00 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 15:38:01 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 15:38:02 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Testing kokare
+2026-04-07 15:38:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-07 18:19:16 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 18:19:22 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 18:19:22 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 18:19:22 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 18:19:24 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 18:19:54 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 18:20:09 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 18:20:10 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 18:20:12 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 18:20:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 18:20:13 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 18:20:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 18:20:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 18:20:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 18:20:22 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 18:20:23 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 18:20:24 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 18:20:26 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 18:20:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 18:20:42 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 18:20:42 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 18:20:42 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 18:21:03 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 18:21:04 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Fullname1 Lastname
+2026-04-07 18:21:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 19:07:45 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 19:07:48 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 19:07:48 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 19:07:48 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 19:07:48 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 19:07:53 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 19:07:54 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 19:07:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 19:07:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 19:07:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 19:07:58 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 19:07:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 19:08:00 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 19:08:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 19:08:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 19:08:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 19:08:17 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 19:08:17 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: User Lastname
+2026-04-07 19:08:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 21:51:22 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 21:51:35 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 21:51:35 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 21:51:35 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 21:51:35 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 21:51:46 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 21:51:47 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 21:51:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 21:51:50 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 21:51:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 21:52:26 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 21:52:27 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 21:52:27 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 21:52:28 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 21:52:35 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 21:52:35 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: manda user
+2026-04-07 21:52:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 22:32:31 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 22:32:33 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:32:33 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:32:33 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:32:34 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 22:32:42 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - failed to apply the border to an element: Element with name: username
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [139bcb89df541b546b5524a0fac24da9, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.ADC6FC4F6756ECBF0AEE7754293D7B54.d.3C979A623BB6BD9B928D8EF873F2121B.e.2}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62696}, goog:processID: 17464, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62696/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 139bcb89df541b546b5524a0fac24da9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:36)
+	at com.orangehrm.test.HomePageTest.verifyOrangeHRMLogo(HomePageTest.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 22:32:45 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - failed to apply the border to an element: Element with name: password
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [139bcb89df541b546b5524a0fac24da9, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.ADC6FC4F6756ECBF0AEE7754293D7B54.d.3C979A623BB6BD9B928D8EF873F2121B.e.4}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62696}, goog:processID: 17464, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62696/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 139bcb89df541b546b5524a0fac24da9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:37)
+	at com.orangehrm.test.HomePageTest.verifyOrangeHRMLogo(HomePageTest.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 22:32:46 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - failed to apply the border to an element: Element with text: Login
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [139bcb89df541b546b5524a0fac24da9, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.ADC6FC4F6756ECBF0AEE7754293D7B54.d.3C979A623BB6BD9B928D8EF873F2121B.e.6}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62696}, goog:processID: 17464, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62696/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 139bcb89df541b546b5524a0fac24da9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:44)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:38)
+	at com.orangehrm.test.HomePageTest.verifyOrangeHRMLogo(HomePageTest.java:28)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:46 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with name: username
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0f88a864d012b6b0770c17ee8a89f381, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.6373DB14EC6ACF9C01FCDAA89C302038.d.375BA4D1197298CC86D660132E5E495D.e.2}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62698}, goog:processID: 5756, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62698/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f88a864d012b6b0770c17ee8a89f381
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:36)
+	at com.orangehrm.test.LoginPageTest.inValidLoginTest(LoginPageTest.java:45)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 22:32:48 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with name: password
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0f88a864d012b6b0770c17ee8a89f381, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.6373DB14EC6ACF9C01FCDAA89C302038.d.375BA4D1197298CC86D660132E5E495D.e.4}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62698}, goog:processID: 5756, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62698/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f88a864d012b6b0770c17ee8a89f381
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:37)
+	at com.orangehrm.test.LoginPageTest.inValidLoginTest(LoginPageTest.java:45)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: Login
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0f88a864d012b6b0770c17ee8a89f381, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.6373DB14EC6ACF9C01FCDAA89C302038.d.375BA4D1197298CC86D660132E5E495D.e.6}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62698}, goog:processID: 5756, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62698/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f88a864d012b6b0770c17ee8a89f381
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:44)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:38)
+	at com.orangehrm.test.LoginPageTest.inValidLoginTest(LoginPageTest.java:45)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-1] WARN  ActionDriver - failed to apply the border to an element: unable to describe the element
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [139bcb89df541b546b5524a0fac24da9, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.ADC6FC4F6756ECBF0AEE7754293D7B54.d.FC4E0D8820F826B8554562D2C214E7BE.e.30}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62696}, goog:processID: 17464, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62696/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 139bcb89df541b546b5524a0fac24da9
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.isDisplayed(ActionDriver.java:137)
+	at com.orangehrm.pages.HomePage.verifyOrangeHRMLogo(HomePage.java:32)
+	at com.orangehrm.test.HomePageTest.verifyOrangeHRMLogo(HomePageTest.java:29)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:49 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-07 22:32:56 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: Invalid credentials
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0f88a864d012b6b0770c17ee8a89f381, executeScript {script=arguments[0].apply.border='3px solid red', args=[{element-6066-11e4-a52e-4f735466cecf=f.6373DB14EC6ACF9C01FCDAA89C302038.d.C747B5AEE349B47CB661EC7CD60714C9.e.32}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62698}, goog:processID: 5756, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62698/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f88a864d012b6b0770c17ee8a89f381
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.compareText(ActionDriver.java:100)
+	at com.orangehrm.pages.LoginPage.verifyErrorMessage(LoginPage.java:53)
+	at com.orangehrm.test.LoginPageTest.inValidLoginTest(LoginPageTest.java:48)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:32:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 22:32:57 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with name: username
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.17F5D230AE0F1C62F1480C4091758881.e.2}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:36)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:30)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 22:33:11 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with name: password
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.17F5D230AE0F1C62F1480C4091758881.e.4}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.enterText(ActionDriver.java:62)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:37)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:30)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 22:33:12 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: Login
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.17F5D230AE0F1C62F1480C4091758881.e.6}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:44)
+	at com.orangehrm.pages.LoginPage.login(LoginPage.java:38)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:30)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:33:14 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: Admin
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.1CAA430DB3D72B78A070817D53CE103E.e.31}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.isDisplayed(ActionDriver.java:137)
+	at com.orangehrm.pages.HomePage.isAdminTabVisible(HomePage.java:27)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:32)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:14 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 22:33:14 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: roshani user
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.1CAA430DB3D72B78A070817D53CE103E.e.38}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:44)
+	at com.orangehrm.pages.HomePage.logout(HomePage.java:37)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:34)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: roshani user
+2026-04-07 22:33:15 [TestNG-test=OrangeHRMTest-2] WARN  ActionDriver - failed to apply the border to an element: Element with text: Logout
+org.openqa.selenium.JavascriptException: javascript error: Cannot set properties of undefined (setting 'border')
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [39c22063582bcf08974e2f8a5210602c, executeScript {script=arguments[0].apply.border='3px solid green', args=[{element-6066-11e4-a52e-4f735466cecf=f.EF7F37BE794803780EBB021B128C5399.d.1CAA430DB3D72B78A070817D53CE103E.e.39}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\himan\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55641}, goog:processID: 10856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55641/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39c22063582bcf08974e2f8a5210602c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:492)
+	at com.orangehrm.actiondriver.ActionDriver.applyBorder(ActionDriver.java:273)
+	at com.orangehrm.actiondriver.ActionDriver.click(ActionDriver.java:44)
+	at com.orangehrm.pages.HomePage.logout(HomePage.java:38)
+	at com.orangehrm.test.LoginPageTest.verifyValidLoginTest(LoginPageTest.java:34)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-07 22:33:16 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 22:34:11 [main] INFO  BaseClass - config.properties file loaded
+2026-04-07 22:34:14 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:34:14 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:34:14 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:34:14 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-07 22:34:17 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-07 22:34:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-07 22:34:19 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->abc
+2026-04-07 22:34:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-07 22:34:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin
+2026-04-07 22:34:20 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-07 22:34:21 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:34:26 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-07 22:34:26 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-07 22:34:28 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-07 22:34:50 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:34:50 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:34:50 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 22:34:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-07 22:34:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 22:34:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-07 22:34:52 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:34:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-07 22:34:54 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: roshani user
+2026-04-07 22:34:55 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-07 22:34:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: roshani user
+2026-04-07 22:34:56 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-07 22:34:56 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-07 22:34:56 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-07 22:34:56 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-07 22:34:57 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-07 22:34:57 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-07 22:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element unable to describe the element
+2026-04-07 22:34:59 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-08 00:07:15 [main] INFO  BaseClass - config.properties file loaded
+2026-04-08 00:07:19 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:07:19 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:07:19 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-08 00:07:25 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-08 00:07:26 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-08 00:07:27 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-08 00:07:27 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-08 00:07:28 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element unable to describe the element
+2026-04-08 00:07:28 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-08 00:09:19 [main] INFO  BaseClass - config.properties file loaded
+2026-04-08 00:09:21 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:09:21 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:09:21 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:09:22 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-08 00:09:27 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 23
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-08 00:09:29 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 21
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-08 00:09:30 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-08 00:09:31 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-08 00:09:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-08 00:09:31 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-08 00:09:32 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element unable to describe the element
+2026-04-08 00:09:32 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-08 00:09:33 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 22
+2026-04-08 00:09:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-08 00:09:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-08 00:09:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-08 00:09:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-08 00:09:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-08 00:09:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-08 00:09:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-08 00:09:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-08 00:09:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: <script>alert('xss')</script> '; DROP TABLE employ....
+2026-04-08 00:09:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: <script>alert('xss')</script> '; DROP TABLE employ....
+2026-04-08 00:09:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-08 00:09:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
+2026-04-09 11:19:19 [main] INFO  BaseClass - config.properties file loaded
+2026-04-09 11:19:27 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:27 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:27 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:27 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:36 [TestNG-test=OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-09 11:19:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:19:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:19:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:19:37 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 24
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:19:38 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:19:39 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:19:39 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:19:39 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:19:39 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:19:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:19:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:19:40 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:19:41 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:41 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element unable to describe the element
+2026-04-09 11:19:42 [TestNG-test=OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:19:48 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:19:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:19:49 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:19:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:19:51 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:19:52 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:19:58 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:19:59 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:19:59 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:19:59 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:19:59 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:20:00 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:20:00 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:20:02 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:20:02 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:20:03 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:20:12 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:20:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:20:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:20:13 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:20:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-09 11:20:15 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-09 11:20:16 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Jane Doe
+2026-04-09 11:20:16 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Jane Doe
+2026-04-09 11:20:16 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-09 11:20:18 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-09 11:20:22 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:20:40 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:20:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:20:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:20:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:20:41 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:20:43 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-09 11:20:43 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-09 11:20:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Jane Doe
+2026-04-09 11:20:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Jane Doe
+2026-04-09 11:20:44 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-09 11:20:45 [TestNG-test=OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-09 11:21:36 [main] INFO  BaseClass - config.properties file loaded
+2026-04-09 11:21:39 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:21:39 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:21:39 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:21:40 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] DEBUG BaseClass - This is a debug message
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] WARN  BaseClass - This is a warn message
+2026-04-09 11:21:42 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - actiondriver initialised for thread: 28
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] DEBUG BaseClass - This is a debug message
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] WARN  BaseClass - This is a warn message
+2026-04-09 11:21:46 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - actiondriver initialised for thread: 27
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] DEBUG BaseClass - This is a debug message
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] WARN  BaseClass - This is a warn message
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - actiondriver initialised for thread: 25
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:21:48 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:21:49 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:21:50 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:21:50 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:21:50 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:21:50 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:21:51 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:21:51 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:21:51 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:21:52 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Applied the border with color greento element unable to describe the element
+2026-04-09 11:21:52 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - Displayed element isunable to describe the element
+2026-04-09 11:21:53 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:21:53 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:21:55 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:22:02 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:22:03 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:22:03 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:22:03 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:22:05 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:22:05 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:22:06 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:22:12 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:22:13 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin1
+2026-04-09 11:22:13 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:22:13 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:22:13 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:22:14 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:22:15 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color redto element Element with text: Invalid credentials
+2026-04-09 11:22:15 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Text not Matched Invalid credentials not equalsinvalid
+2026-04-09 11:22:17 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:22:26 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:22:27 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:22:27 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:22:27 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:22:27 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:22:28 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:22:30 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-09 11:22:30 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-09 11:22:31 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Jane Doe
+2026-04-09 11:22:31 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Jane Doe
+2026-04-09 11:22:31 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-09 11:22:32 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with classname: oxd-userdropdown-link
+2026-04-09 11:22:35 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - Webdriver initialised and browser maximised
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] TRACE BaseClass - This is a Trace Message
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] DEBUG BaseClass - This is a debug message
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] WARN  BaseClass - This is a warn message
+2026-04-09 11:22:41 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - actiondriver initialised for thread: 26
+2026-04-09 11:22:42 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: username
+2026-04-09 11:22:42 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: username-->admin
+2026-04-09 11:22:42 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with name: password
+2026-04-09 11:22:42 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - entered text on:Element with name: password-->admin123
+2026-04-09 11:22:42 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Login
+2026-04-09 11:22:43 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Login
+2026-04-09 11:22:45 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Admin
+2026-04-09 11:22:45 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Displayed element isElement with text: Admin
+2026-04-09 11:22:46 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Jane Doe
+2026-04-09 11:22:46 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Jane Doe
+2026-04-09 11:22:46 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Applied the border with color greento element Element with text: Logout
+2026-04-09 11:22:47 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element --> Element with text: Logout
